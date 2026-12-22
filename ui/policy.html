@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Policy Detail | Immigration Policy Tracking Project UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Policy detail view for IPTP search UI." />
+    <link rel="apple-touch-icon" sizes="180x180" href="./static/images/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./static/images/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./static/images/favicon/favicon-16x16.png" />
+    <link rel="shortcut icon" href="./static/images/favicon/favicon.ico" />
+    <link rel="mask-icon" href="./static/images/favicon/safari-pinned-tab.svg" color="#922846" />
+    <meta name="msapplication-TileColor" content="#922846" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="stylesheet" type="text/css" href="./static/css/main.css?v=relevance-bands" />
+  </head>
+  <body class="page--detail page--policy">
+    <a href="#main-content" class="skipnav">Skip to main content</a>
+
+    <header class="masthead" id="masthead">
+      <div class="navbar wrap">
+        <h1 class="subtitle"><a href="./index.html">Immigration Policy Tracking Project</a></h1>
+
+        <nav id="main-menu" class="main-menu" aria-label="Main menu">
+          <a href="#masthead" id="main-menu-close" class="menu-close" aria-label="Close main menu">
+            <span class="sr-only">Close main menu</span>
+            <span class="fa fa-close" aria-hidden="true">
+              <svg class="menu-close" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M11.854 4.146C11.9006 4.19244 11.9375 4.24762 11.9627 4.30837C11.9879 4.36911 12.0009 4.43423 12.0009 4.5C12.0009 4.56577 11.9879 4.63089 11.9627 4.69163C11.9375 4.75238 11.9006 4.80755 11.854 4.854L4.85399 11.854C4.7601 11.9479 4.63277 12.0006 4.49999 12.0006C4.36721 12.0006 4.23988 11.9479 4.14599 11.854C4.0521 11.7601 3.99936 11.6328 3.99936 11.5C3.99936 11.3672 4.0521 11.2399 4.14599 11.146L11.146 4.146C11.1924 4.09944 11.2476 4.06249 11.3084 4.03729C11.3691 4.01208 11.4342 3.99911 11.5 3.99911C11.5658 3.99911 11.6309 4.01208 11.6916 4.03729C11.7524 4.06249 11.8075 4.09944 11.854 4.146V4.146Z" fill="currentColor"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M4.14599 4.146C4.09943 4.19244 4.06249 4.24762 4.03728 4.30837C4.01207 4.36911 3.9991 4.43423 3.9991 4.5C3.9991 4.56577 4.01207 4.63089 4.03728 4.69163C4.06249 4.75238 4.09943 4.80755 4.14599 4.854L11.146 11.854C11.2399 11.9479 11.3672 12.0006 11.5 12.0006C11.6328 12.0006 11.7601 11.9479 11.854 11.854C11.9479 11.7601 12.0006 11.6328 12.0006 11.5C12.0006 11.3672 11.9479 11.2399 11.854 11.146L4.85399 4.146C4.80755 4.09944 4.75237 4.06249 4.69163 4.03729C4.63088 4.01208 4.56576 3.99911 4.49999 3.99911C4.43423 3.99911 4.36911 4.01208 4.30836 4.03729C4.24761 4.06249 4.19244 4.09944 4.14599 4.146V4.146Z" fill="currentColor"/>
+              </svg>
+            </span>
+          </a>
+
+          <ul style="display: flex; justify-content: space-between; margin-left: 30px">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./search.html">Policies</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <a href="#" class="nav-subscribe-button" tabindex="0">Subscribe</a>
+          </ul>
+        </nav>
+
+        <a href="#main-menu" id="main-menu-toggle" class="menu-toggle" aria-label="Open main menu">
+          <span class="sr-only">Open main menu</span>
+          <span class="fa fa-bars" aria-hidden="true">
+            <svg class="menu-open" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.75 4.75H13.25" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"/>
+              <path d="M2.75 8H13.25" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"/>
+              <path d="M2.75 11.25H13.25" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </a>
+
+        <a href="#main-menu-toggle" class="backdrop" tabindex="-1" aria-hidden="true" hidden></a>
+      </div>
+    </header>
+
+    <div class="header spotlight-bg">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="breadcrumbs">
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-list__item">
+              <a class="breadcrumb__link" href="./index.html">Home</a>
+            </li>
+            <li class="breadcrumb-list__item">
+              <a class="breadcrumb__link" href="./search.html">Policies</a>
+            </li>
+            <li class="breadcrumb-list__item">
+              <a class="breadcrumb__link" href="./search.html">Search Results</a>
+            </li>
+          </ol>
+        </nav>
+
+        <h4 class="policy-details__term" id="policy-term"></h4>
+        <h1 class="policy-details__title" id="policy-title">Policy Detail</h1>
+      </div>
+    </div>
+
+    <main class="main main--no-padding" id="main-content">
+      <section id="tab-policy-overview">
+        <div class="wrap">
+          <div class="grid-row tuck-over tuck-over--top">
+            <div class="grid-col--12 tablet-s:grid-col--8">
+              <ol class="timeline timeline--mini padding-top--5" id="policy-timeline">
+                <li class="timeline__item timeline-item">
+                  <span class="date timeline__item-dot" id="policy-date">Date unavailable</span>
+                  <p class="lead-text" id="policy-summary">Loading policy summary...</p>
+                  <h4 class="policy-details__heading margin-top--2">Relevant Chunk:</h4>
+                  <p id="policy-chunk-snippet" style="margin-top: 1.2rem; white-space: pre-wrap;">Loading chunk snippet...</p>
+                  <p id="policy-source" style="margin-top: 1.2rem; font-size: 1.4rem;"></p>
+                </li>
+              </ol>
+              <p style="margin-top: 1.6rem;">
+                <a href="./search.html">Back to search results</a>
+              </p>
+            </div>
+            <div class="grid-col--12 tablet-s:grid-col--4 tablet-s:padding-left--5">
+              <div class="policy-details shadow-box show-box--full-height tablet-s:padding--0">
+                <div class="tablet-s:padding--4 policy-detail--current-status">
+                  <h4 class="policy-details__heading">Current Status</h4>
+                  <span class="status" id="policy-current-status">Loading</span>
+                </div>
+                <div class="tablet-s:padding--4">
+                  <h4 class="policy-details__heading no-border">Policy Metadata</h4>
+                  <p id="policy-state"></p>
+                  <p id="policy-meta"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div style="background-color: #2e3638; padding: 20px 0;">
+      <div class="footer">
+        <div class="wrap">
+          <cite>&copy; 2026 Immigration Policy Tracking Project</cite>
+        </div>
+      </div>
+    </div>
+
+    <script src="./static/js/main.js?v=relevance-bands"></script>
+    <script src="./static/js/policy.js"></script>
+  </body>
+</html>
