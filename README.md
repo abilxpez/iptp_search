@@ -12,7 +12,6 @@ I moved index loading and model warmup into a persistent search service, with pe
 - [Search service](scripts/hybrid/search_service.py) handles resource reuse, startup warmup, timing, and relevance scoring.
 - [Relevance features](scripts/hybrid/logistic_regression/relevance_features.py) turns retrieval ranks, scores, and judgments into model inputs and labels.
 - [Classifier cross-validation and threshold analysis](scripts/hybrid/logistic_regression/evaluate_relevance_model.py) compares feature sets and measures precision and recall on held-out queries.
-- [Search ranking metrics](tests/eval_ir_metrics.py) compares ranked result lists using nDCG@5, MRR@5, Success@5, and P@5.
 
 ## Running the Prototype
 
@@ -54,7 +53,7 @@ The retrieval evaluator computes metrics per query and averages them over the ju
 | RRF | 0.9740 | 0.9333 | 0.9333 | 0.3867 |
 | RRF + cross-encoder | 0.9715 | 0.9000 | 0.9333 | 0.3867 |
 
-BM25 placed the first relevant result highest on average, while semantic search returned the highest fraction of relevant results in the top five. Cross-encoder reranking added inference time without improving the measured ranking metrics over RRF on this set. [Search ranking metrics script](tests/eval_ir_metrics.py)
+BM25 placed the first relevant result highest on average, while semantic search returned the highest fraction of relevant results in the top five. Cross-encoder reranking added inference time without improving the measured ranking metrics over RRF on this set.
 
 ### Relevance Classification
 
