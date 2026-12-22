@@ -8,10 +8,10 @@ I moved index loading and model warmup into a persistent search service, with pe
 
 ## Code Highlights
 
-- [Hybrid retrieval and rank fusion](scripts/hybrid/search_rrf.py) combines ranked results and preserves source evidence for each policy.
-- [Search service](scripts/hybrid/search_service.py) handles resource reuse, startup warmup, timing, and relevance scoring.
-- [Relevance features](scripts/hybrid/logistic_regression/relevance_features.py) turns retrieval ranks, scores, and judgments into model inputs and labels.
-- [Classifier cross-validation and threshold analysis](scripts/hybrid/logistic_regression/evaluate_relevance_model.py) compares feature sets and measures precision and recall on held-out queries.
+- [Hybrid Retrieval](scripts/hybrid/search_rrf.py) combines keyword and semantic rankings into policy-level results with supporting passages.
+- [Persistent Search Service](scripts/hybrid/search_service.py) warms up indexes and models at startup and reuses them across queries.
+- [Relevance Classifier Training](scripts/hybrid/logistic_regression/train_relevance_model.py) trains and saves a logistic regression model that scores policy relevance.
+- [Classifier Evaluation and Threshold Analysis](scripts/hybrid/logistic_regression/evaluate_relevance_model.py) compares feature sets and measures precision and recall on held-out queries.
 
 ## Running the Prototype
 
