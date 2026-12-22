@@ -65,3 +65,5 @@ Query-grouped cross-validation kept all candidates for a query in the same fold.
 The bundled demo exercises indexing, retrieval, and the UI with fictional records. Reproducing the reported metrics requires the original corpus and judgments. The AWS ingestion commands require authorized access to source exports and documents. Index builders can use compatible chunks from another corpus, and the evaluation and training commands accept compatible judged CSVs.
 
 See the [retrieval design and commands](docs/retrieval_design_doc.md), [relevance training and evaluation commands](docs/relevance_filter_logistic_regression.md), and [test notes](docs/tests.md).
+
+For a more in-depth explanation of the pipeline, design choices, and evaluation, see the [complete original README](docs/full-readme.md).
