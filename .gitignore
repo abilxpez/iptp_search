@@ -1,0 +1,33 @@
+# Python artefacts
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Cache
+.pytest_cache/
+
+# Local secrets/config
+.env
+.env.*
+config.local.json
+*.local.json
+
+# Keep generated and private data out of the public repository.
+/data/*
+!/data/text/
+/data/text/*
+!/data/text/stopwords_en.txt
+/.venv/
+/venv/
+/.aws/
+*.parquet
+*.sqlite
+*.faiss
+*.joblib
+*.pem
+*.key
+
+.DS_Store
+**/.DS_Store
+*.sqlite-shm
+*.sqlite-wal
